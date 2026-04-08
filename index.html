@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- 
+  ═══════════════════════════════════════════
+  🧠 CABEÇA DO DOCUMENTO (head)
+  O usuário NÃO vê isso na tela.
+  É onde configuramos o site "por baixo dos panos".
+  ═══════════════════════════════════════════
+-->
+<head>
+  <!-- Define o idioma e os caracteres (acentos, ç, etc.) -->
+  <meta charset="UTF-8">
+
+  <!-- Faz o site funcionar bem no celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título que aparece na aba do navegador -->
+  <title>Prof. João Silva | Curso de História</title>
+
+  <!-- 🔗 Aqui conectamos o arquivo CSS (o visual do site) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonte do Google Fonts (tipografia elegante) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<!-- 
+  ═══════════════════════════════════════════
+  👁️ CORPO DO DOCUMENTO (body)
+  Tudo que o usuário VÊ na tela fica aqui.
+  ═══════════════════════════════════════════
+-->
+<body>
+
+  <!-- ─────────────────────────────────────
+    🔝 SEÇÃO 1: CABEÇALHO (header)
+    Aparece no topo da página.
+    Contém o nome do professor e o menu.
+  ───────────────────────────────────────── -->
+  <header>
+    <div class="container">
+      <!-- Logo / Nome -->
+      <h1 class="logo">Prof. João Silva</h1>
+
+      <!-- Menu de navegação -->
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#curso">O Curso</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#comprar">Comprar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ─────────────────────────────────────
+    🦸 SEÇÃO 2: HERO (destaque principal)
+    A primeira coisa que o visitante vê.
+    Deve chamar atenção e ter um botão de ação.
+  ───────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container">
+      <!-- Título principal -->
+      <h2>Entenda a História de um jeito que ninguém te ensinou</h2>
+
+      <!-- Subtítulo / descrição curta -->
+      <p>Um curso completo e aprofundado para quem quer dominar a história do Brasil e do Mundo — do zero ao avançado.</p>
+
+      <!-- Botão de chamada para ação (CTA) -->
+      <!-- o href="#comprar" leva o usuário até a seção de compra -->
+      <a href="#comprar" class="btn">Quero me inscrever agora</a>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────
+    👨‍🏫 SEÇÃO 3: SOBRE O PROFESSOR
+    Apresenta quem está por trás do curso.
+    Gera confiança no visitante.
+  ───────────────────────────────────────── -->
+  <section id="sobre" class="sobre">
+    <div class="container duas-colunas">
+
+      <!-- Foto do professor -->
+      <!-- Substitua "foto-professor.jpg" pela foto real -->
+      <img src="foto-professor.jpg" alt="Foto do Professor João Silva" class="foto-professor">
+
+      <!-- Texto sobre ele -->
+      <div>
+        <h2>Quem é o Professor?</h2>
+        <p>
+          João Silva é professor de História há 15 anos, especialista em História do Brasil
+          e mestre pela Universidade Federal. Já formou mais de 2.000 alunos.
+        </p>
+        <p>
+          Seu método une rigor acadêmico e linguagem simples, tornando o aprendizado
+          acessível para todos — do estudante ao entusiasta.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────
+    📚 SEÇÃO 4: O CURSO
+    Mostra o que o aluno vai aprender.
+    Use tópicos diretos e claros.
+  ───────────────────────────────────────── -->
+  <section id="curso" class="curso">
+    <div class="container">
+      <h2>O que você vai aprender</h2>
+
+      <!-- Grade de módulos do curso -->
+      <div class="grade-modulos">
+
+        <!-- Cada "card" representa um módulo -->
+        <div class="card">
+          <span class="numero">01</span>
+          <h3>Pré-História e Antiguidade</h3>
+          <p>Das primeiras civilizações ao Império Romano.</p>
+        </div>
+
+        <div class="card">
+          <span class="numero">02</span>
+          <h3>Brasil Colônia</h3>
+          <p>Descobrimento, exploração e resistência indígena.</p>
+        </div>
+
+        <div class="card">
+          <span class="numero">03</span>
+          <h3>Guerras Mundiais</h3>
+          <p>Causas, conflitos e consequências para o mundo moderno.</p>
+        </div>
+
+        <div class="card">
+          <span class="numero">04</span>
+          <h3>Brasil República</h3>
+          <p>Da Proclamação aos dias atuais.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────
+    💬 SEÇÃO 5: DEPOIMENTOS
+    Prova social — quem já comprou e aprovou.
+    Aumenta muito a conversão!
+  ───────────────────────────────────────── -->
+  <section id="depoimentos" class="depoimentos">
+    <div class="container">
+      <h2>O que dizem os alunos</h2>
+
+      <div class="grade-depoimentos">
+
+        <div class="depoimento">
+          <!-- ⭐ Estrelas de avaliação -->
+          <p class="estrelas">★★★★★</p>
+          <p>"Melhor curso de história que já fiz. Passei em 3 concursos depois disso!"</p>
+          <strong>— Maria Clara, 28 anos</strong>
+        </div>
+
+        <div class="depoimento">
+          <p class="estrelas">★★★★★</p>
+          <p>"O professor explica de um jeito que fica na cabeça. Recomendo demais."</p>
+          <strong>— Carlos Eduardo, estudante</strong>
+        </div>
+
+        <div class="depoimento">
+          <p class="estrelas">★★★★★</p>
+          <p>"Finalmente entendi a linha do tempo do Brasil. Valeu cada centavo."</p>
+          <strong>— Ana Lima, professora</strong>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────
+    💰 SEÇÃO 6: ÁREA DE COMPRA
+    Aqui o visitante decide comprar.
+    Destaque o preço e o botão com clareza.
+  ───────────────────────────────────────── -->
+  <section id="comprar" class="comprar">
+    <div class="container centro">
+      <h2>Garanta sua vaga agora</h2>
+      <p>Acesso vitalício · Certificado incluso · Suporte do professor</p>
+
+      <!-- Preço -->
+      <div class="preco">
+        <span class="de">De R$ 297,00 por apenas</span>
+        <span class="por">R$ 197,00</span>
+        <span class="parcela">ou 12x de R$ 19,90</span>
+      </div>
+
+      <!-- Botão principal de compra -->
+      <!-- Substitua o href pelo link real da plataforma (Hotmart, Kiwify, etc.) -->
+      <a href="LINK-DA-PLATAFORMA-AQUI" class="btn btn-compra" target="_blank">
+        ✅ Comprar agora com segurança
+      </a>
+
+      <p class="garantia">🔒 Pagamento 100% seguro · Garantia de 7 dias</p>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────
+    🔚 RODAPÉ (footer)
+    Informações finais: contato, redes sociais.
+  ───────────────────────────────────────── -->
+  <footer>
+    <div class="container centro">
+      <p>© 2026 Prof. João Silva · Todos os direitos reservados</p>
+      <p>Dúvidas? <a href="mailto:contato@profjoao.com.br">contato@profjoao.com.br</a></p>
+    </div>
+  </footer>
+
+  <!-- 🔗 Conectamos o JavaScript no FIM do body (boa prática) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
